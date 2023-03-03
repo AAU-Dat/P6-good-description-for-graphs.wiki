@@ -1,6 +1,6 @@
 ## Already made solutions
 
-### fedX
+### FedX
 "FedX propose novel join processing and grouping techniques to minimize the number of remote requests, and develop an effective solution for source selection in the absence of preprocessed metadata."
 This means that FedX is a query processing system for federated RDF data. It works on SPARQL queries. It works as follows: FedX looks after triple patterns, if a pattern matches with another triple pattern by a federation, a federation is like a head for the triple, that explains what it is. It then takes the triple patterns and looks for the best source to get. 
 
