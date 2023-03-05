@@ -65,3 +65,4 @@ In addition to dataset selection and federated querying, VoID-based approaches c
 Overall, VoID-based approaches are an important tool for improving the efficiency and accuracy of RDF data integration and querying across multiple datasets. By using VoID metadata to guide dataset selection, federated querying, and data discovery, it is possible to create more powerful and effective RDF-based applications. 
 
 ### sources
+https://www.w3.org/TR/void/
