@@ -10,7 +10,7 @@ For example, a section label would be sec:this-is-a-section-label, and a table w
 
 ###### Example
 ```tex
-\section{introduction}\label{sec:introduction}
+\section{Introduction}\label{sec:introduction}
 ```
 
 ### Bibliography
