@@ -18,7 +18,7 @@ The bibliography follows the IEEE citation style. The bib file should contain mi
 
 ###### Example
 ```bib
-@misc{Drunge,
+@misc{d-runge,
   author  = {{Daniel Runge Petersen}},
   url     = {https://github.com/AAU-Dat/templates},
   title   = {AAU-Dat templates},
