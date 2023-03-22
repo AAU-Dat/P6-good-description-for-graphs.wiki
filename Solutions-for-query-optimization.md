@@ -66,3 +66,6 @@ Overall, VoID-based approaches are an important tool for improving the efficienc
 
 ### sources
 https://www.w3.org/TR/void/
+
+
+https://github.com/whanley/RDF-tutorial/blob/master/making-a-small-rdf-database.md
