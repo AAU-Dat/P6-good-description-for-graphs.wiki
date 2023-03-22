@@ -1,0 +1,1 @@
+Because [[Void]] is written in rdfs and is therefore an ontologi (https://www.w3.org/TR/void/).  void is an [[ontology]]/vocabulary used for describing meta data about a dataset. 
