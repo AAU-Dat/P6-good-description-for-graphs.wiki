@@ -1,6 +1,6 @@
 VoID (Vocabulary of Interlinked Datasets) is a metadata vocabulary for describing RDF (Resource Description Framework) datasets. It provides a way to describe the structure and content of a dataset, including information about the data sources, the classes and properties used in the dataset, and the size and format of the data.
 
-Here are some simple examples to illustrate VoID concepts using plain text:
+Here are a simple examples to illustrate VoID concepts :
 
 Dataset Description To describe a dataset using VoID, we use the "void:Dataset" class. For example: 
 ```php
